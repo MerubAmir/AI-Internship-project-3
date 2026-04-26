@@ -1,0 +1,142 @@
+# 🏠 House Price Prediction
+
+## 📌 Overview
+
+The dataset is picked from kaggle 
+This project predicts house prices using machine learning based on property features such as size, number of bedrooms, bathrooms, location, and other housing attributes.
+
+The model is built using Python and Scikit-learn and follows a complete machine learning pipeline including preprocessing, training, evaluation, and visualization.
+
+---
+
+## 📂 Project Structure
+
+```
+House-price-prediction/
+│
+├── data/
+│   └── house-price.csv
+│
+├── price-predict.ipynb
+│
+└── README.md
+```
+
+---
+
+## ⚙️ Features Used
+
+* Bedrooms
+* Bathrooms
+* Square footage (living area, lot size)
+* Floors
+* Waterfront
+* View
+* Condition
+* Year built / renovated
+* Location (city encoded)
+
+---
+
+## 🧠 Machine Learning Model
+
+Linear Regression
+
+---
+
+## 🔧 Steps in Project
+
+### 1. Data Preprocessing
+
+* Removed irrelevant columns (street, date, country, etc.)
+* Handled missing values using mean imputation
+
+### 2. Model Training
+
+* Split dataset into training and testing sets (80/20 split)
+* Trained  Regression model
+
+### 3. Prediction
+
+* Predicted house prices using trained model
+
+### 4. Evaluation
+
+* Mean Absolute Error (MAE)
+* Root Mean Squared Error (RMSE)
+
+### 5. Visualization
+
+* Actual vs Predicted prices
+* Price distribution graph
+
+---
+
+## 📊 Model Evaluation
+
+Performance metrics:
+
+* **MAE** → Average prediction error
+* **RMSE** → Penalizes large errors more
+
+Lower values indicate better performance.
+
+---
+
+## 🚀 How to Run This Project
+
+### 1️⃣ Clone Repository
+
+```bash
+git clone https://github.com/your-username/House-price-prediction.git
+cd House-price-prediction
+```
+
+---
+
+### 2️⃣ Install Dependencies
+
+```bash
+pip install pandas numpy matplotlib seaborn scikit-learn
+```
+
+---
+
+### 3️⃣ Run Notebook
+
+Start Jupyter Notebook:
+
+```bash
+jupyter notebook
+```
+
+Open:
+
+```
+price-predict.ipynb
+```
+
+Run all cells.
+
+---
+
+
+
+---
+
+## 🔮 Future Improvements
+
+* Gradient Boosting can be used
+* Hyperparameter tuning for better accuracy
+* Outlier detection
+* Feature engineering
+* Deployment as web app (FastAPI or Flask)
+
+---
+
+## 👨‍💻 Author
+
+Merub Amir
+
+---
+
